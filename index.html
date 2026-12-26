@@ -264,9 +264,9 @@ meta.textContent='Selesai: '+result.width+' x '+result.height+' px, sekitar '+Ma
 },fmt,q);
 }
 document.getElementById('format').onchange=function(){if(img&&downloadBtn.style.display!=='none')prepareDownload()};
-openTool(TOOLS[0]);
-panel.classList.remove('open');
-document.querySelectorAll('.card').forEach(function(c){c.classList.remove('active')});
+//openTool(TOOLS[0]);
+current=TOOLS[0];
 </script>
+
 </body>
 </html>
